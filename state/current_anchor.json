@@ -1,17 +1,17 @@
 {
-  "utc_iso": "2026-12-25T12:58:04.517212+00:00",
-  "unix_epoch": 1798203484,
+  "utc_iso": "2026-12-25T22:25:08.718369+00:00",
+  "unix_epoch": 1798237508,
   "calendar": {
     "year": 2026,
     "month": 12,
     "day": 25,
-    "hour": 12,
-    "minute": 58,
-    "second": 4,
+    "hour": 22,
+    "minute": 25,
+    "second": 8,
     "day_of_week": "Friday",
     "day_of_year": 359,
     "week_number": 52
   },
   "leap_year": false,
-  "synchronized_at": "2026-12-25T12:58:04.517212+00:00"
+  "synchronized_at": "2026-12-25T22:25:08.718369+00:00"
 }
