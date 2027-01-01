@@ -1,17 +1,17 @@
 {
-  "utc_iso": "2027-01-01T05:05:59.724402+00:00",
-  "unix_epoch": 1798779959,
+  "utc_iso": "2027-01-01T14:25:26.696153+00:00",
+  "unix_epoch": 1798813526,
   "calendar": {
     "year": 2027,
     "month": 1,
     "day": 1,
-    "hour": 5,
-    "minute": 5,
-    "second": 59,
+    "hour": 14,
+    "minute": 25,
+    "second": 26,
     "day_of_week": "Friday",
     "day_of_year": 1,
     "week_number": 53
   },
   "leap_year": false,
-  "synchronized_at": "2027-01-01T05:05:59.724402+00:00"
+  "synchronized_at": "2027-01-01T14:25:26.696153+00:00"
 }
